@@ -23,7 +23,7 @@ Teams start off with a headquarters. Each Commander can build a number of additi
 * **Vehicle Factory:** Allows players to purchase vehicles
 * **Automated Base Defense:** Anti-infantry defenses that must be destroyed with vehicles and other anti-armor. This must actually be working before game testing!
 * **Powerplant:** Needed to power base defenses. If a base has insufficient power, vehicle purchases will be more expensive.
-* Passive Income: Allows a slow trickle of build and ammo credits.
+* **Passive Income:** Allows a slow trickle of build and ammo credits.
 
 The Commander building style resembles the Soviet team from Red Alert 3: You click on a button, which will activate a building preview that follows your mouse. The preview turns green when the placement is valid, and red when something is in the way. When the Commander left clicks, a construction zone (not the building) appears. The construction zone has lower health than the normal building. Build/ammo credits will then be withdrawn at a steady rate until the building is complete. At which point the building is functional and upgraded to full health. During construction, spawning additional building (construction zones) should be disabled.
 
