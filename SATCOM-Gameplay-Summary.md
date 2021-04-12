@@ -2,9 +2,9 @@
 
 When a round begins, as usual, players will volunteer to be a Squad Leader, or the Commander of their team. All other players will simply join a squad. 
 
-Each team starts with a headquarters that has a command room in the basement. After the Commander is selected by vote, the Commander is teleported to the command room.
+Each team starts with a headquarters with a command room. After the Commander is selected by vote, the Commander is teleported to the command room.
 
-Commanders can use a computer terminal to get an overhead “RTS” view of the battlefield. From a UI, they can construct buildings, select SLs to give them orders, and attack enemies with commander abilities (air strike, artillery barrage, etc).
+Commanders can use a terminal to get an overhead “RTS” view of the battlefield. From a UI, they can construct buildings, select SLs to give them orders, and attack enemies with commander abilities (air strike, artillery barrage, etc).
 
 Each team has a team-wide pool of build and ammo credits. Credits can be used by the Commander to purchase buildings, and they can be used by normal players to purchase vehicles. Credits can be earned by collecting resources on the map, and bringing them back to your base.
 
