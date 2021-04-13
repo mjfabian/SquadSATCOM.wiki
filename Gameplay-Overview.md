@@ -38,7 +38,7 @@ These features would provide a good foundation for a complete game loop. From he
 
 * Imperium has a high learning curve for Squad players. In a first iteration, some elements should be cut, or made to resemble vanilla Squad. Many of these features can still be added on top of this existing framework. For example:
   * Instead of blast doors, let SLs build HESCOS and existing deployables in the main base. This also gives defensive squads something to do in the beginning of the game. Blast doors could always be added later as a feature or forked project, and they would be much less necessary if there were functional automatic base defenses.
-  * Harvesting is strange unless you have played C&C, Starcraft, etc. -- Collecting resources should build on the existing logi run mechanic (but in reverse; See below)
+  * Harvesting requires explanation unless you have played C&C, Starcraft, etc. -- Collecting resources should build on the existing logi run mechanic (but in reverse)
   * Don’t include Forward Outpost Vehicles (FOVs / deployable spawn trucks). Players already know how logi trucks and FOBs work. Undeploying your FOV also destroyed every deployable attached to it, with no warning to the player. FOVs could always be added later as a feature or forked project. 
   * Combining separate “build” and “ammo” credits into a generic “credit” could actually end up being more confusing to Squad players. Keeping them separated is also necessary for using the existing FOB / Ammo crate system.
   * Get rid of spawning directly on SL. This feature could always be added later as a forked project. While I personally like this feature, it can be added later. In Imperium the UI did not make it obvious when a Commander Spawn was available.
