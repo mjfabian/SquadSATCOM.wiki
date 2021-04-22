@@ -30,7 +30,7 @@ The Commander building style resembles the Soviet team from Red Alert 3: You cli
 # Winning the Game
 In a first iteration, you will technically be able to enter and exit HQ and get to the command room. There are no blast doors to destroy. With automatic base defenses (that give out a team-wide “Enemy Unit Sighted” announcement) will give plenty of notice. If needed, a team-wide "Headquarters breached" announcement could also be implemented. Finally, if games are ending too quickly, blast doors could be added after all.
 
-You can win the game by entering the HQ and destroying the SATCOM control terminal (explosives or shooting just it). You can also win by destroying the HQ from the outside.
+You can win the game by entering the HQ and destroying the SATCOM control terminal. You can also win by destroying the HQ from the outside.
 
 # Issues with Imperium Gameplay that this is addressing
 
@@ -41,7 +41,7 @@ These features would provide a good foundation for a complete game loop. From he
   * Harvesting requires explanation unless you have played C&C, Starcraft, etc. -- Collecting resources should build on the existing logi run mechanic (but in reverse)
   * Don’t include Forward Outpost Vehicles (FOVs / deployable spawn trucks). Players already know how logi trucks and FOBs work. Undeploying your FOV also destroyed every deployable attached to it, with no warning to the player. FOVs could always be added later as a feature or forked project. 
   * Combining separate “build” and “ammo” credits into a generic “credit” could actually end up being more confusing to Squad players. Keeping them separated is also necessary for using the existing FOB / Ammo crate system.
-  * Get rid of spawning directly on SL. This feature could always be added later as a forked project. While I personally like this feature, it can be added later. In Imperium the UI did not make it obvious when a Commander Spawn was available.
+  * Get rid of spawning directly on SL. This feature could always be added later as a forked project. While I personally like this feature, it was buggy in Imperium and the UI did not make it obvious when a Commander Spawn was available.
 * Teams can never lose by simply never electing a Commander (though, there were plans to automatically end the round if a team goes without Commander for x seconds). The game would also “forget” who the commander was and killing them would not end the round. While this was a bug, it should still be noted that tracking the destruction of a couple Unreal “Actors” that aren’t children of existing Squad classes will be easier to implement without bugs.
 * After increasing rounds from 60 to 90 minutes, most rounds would still end in a draw. Rounds would end in a draw even when one team destroyed more blast doors.
 
