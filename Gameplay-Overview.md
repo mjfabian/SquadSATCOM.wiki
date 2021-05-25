@@ -4,9 +4,9 @@ When a round begins, as usual, players will volunteer to be a Squad Leader, or t
 
 Each team starts with a headquarters with a command room. After the Commander is selected by vote, the Commander is teleported to the command room.
 
-Commanders can use a terminal to get an overhead “RTS” view of the battlefield. From a UI, they can construct buildings, select SLs to give them orders, and attack enemies with commander abilities (air strike, artillery barrage, etc).
+Commanders can use a terminal to get an overhead "RTS" view of the battlefield. From a UI, they can construct buildings and vehicles, select Squad Leaders to give them orders, and attack enemies with commander abilities (air strike, artillery barrage, etc). Each team has a Headquarters that stores "construction" and "ammo" credits used for these tasks. Defensive squads can also use these credits create deployables (sandbags, machine gun emplacements, etc) near the Headquarters.
 
-Each team has a team-wide pool of build and ammo credits. Credits can be used by the Commander to purchase buildings, and they can be used by normal players to purchase vehicles. Credits can be earned by collecting resources on the map, and bringing them back to your base.
+Credits can be earned by using a Logistics truck to collect resources on the map, and bringing them back to your base.
 
 Both teams must attack the other base while defending their own. The first team to destroy the enemy headquarters (or breach it and destroy the SATCOM terminal) wins.
 
