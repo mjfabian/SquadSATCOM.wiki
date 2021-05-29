@@ -30,7 +30,7 @@ The Commander building style resembles the Soviet team from Red Alert 3: You cli
 # Winning the Game
 In a first iteration, you will technically be able to enter and exit HQ and get to the command room. There are no blast doors to destroy. With automatic base defenses (that give out a team-wide “Enemy Unit Sighted” announcement) will give plenty of notice. If needed, a team-wide "Headquarters breached" announcement could also be implemented. Finally, if games are ending too quickly, blast doors could be added after all.
 
-You can win the game by entering the HQ and destroying the SATCOM control terminal. You can also win by destroying the HQ from the outside.
+You win by destroying the HQ. You can also win the game by entering the HQ and destroying the SATCOM control terminal.
 
 # Issues with Imperium Gameplay that this is addressing
 
