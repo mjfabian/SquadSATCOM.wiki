@@ -1,4 +1,4 @@
-tl;dr--Squad meets C&C Renegade
+tl;dr--Squad meets C&C Generals
 
 # Gameplay
 
