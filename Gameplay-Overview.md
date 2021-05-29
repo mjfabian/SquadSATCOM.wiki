@@ -1,3 +1,5 @@
+tl;dr--Squad meets C&C Renegade
+
 # Gameplay
 
 When a round begins, as usual, players will volunteer to be a Squad Leader, or the Commander of their team. All other players will simply join a squad. 
